@@ -1,0 +1,40 @@
+{
+  "name": "@sanaa/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript client for the Sanaa AI receptionist API, with webhook signature verification",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://getsanaa.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getsanaa/sanaa-developer-kit.git",
+    "directory": "sdk-typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/getsanaa/sanaa-developer-kit/issues"
+  },
+  "keywords": [
+    "sanaa",
+    "ai-receptionist",
+    "voice-ai",
+    "appointment-scheduling",
+    "webhooks",
+    "mcp",
+    "sdk"
+  ],
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
